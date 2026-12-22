@@ -1,0 +1,14 @@
+{
+  "name": "gotsx-oracle",
+  "private": true,
+  "type": "module",
+  "description": "Renders test cases with real React. Used only by the tests.",
+  "scripts": {
+    "golden": "node golden.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

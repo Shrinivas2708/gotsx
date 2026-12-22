@@ -1,0 +1,11 @@
+[
+  ["",""],
+  ["plain","plain"],
+  ["a & b","a &amp; b"],
+  ["<script>","&lt;script&gt;"],
+  ["\"double\" 'single'","&quot;double&quot; &#x27;single&#x27;"],
+  ["&amp;","&amp;amp;"],
+  ["नमस्ते 👋","नमस्ते 👋"],
+  ["line\nbreak","line\nbreak"],
+  ["a b","a b"]
+]
