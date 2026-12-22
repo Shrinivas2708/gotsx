@@ -1,0 +1,23 @@
+name: Output differs from React
+description: The server HTML is not what React renders, or React reports a hydration error
+labels: [bug, react-mismatch]
+body:
+  - type: textarea
+    id: component
+    attributes:
+      label: Component and props
+      description: The smallest TSX component and JSON props that show the difference.
+      render: tsx
+    validations: { required: true }
+  - type: textarea
+    id: html
+    attributes:
+      label: gotsx output and React output
+      render: html
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: gotsx and React versions.
+    validations: { required: true }

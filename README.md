@@ -1,5 +1,9 @@
 # gotsx
 
+[![CI](https://github.com/Shrinivas2708/gotsx/actions/workflows/ci.yml/badge.svg)](https://github.com/Shrinivas2708/gotsx/actions/workflows/ci.yml)
+[![Security](https://github.com/Shrinivas2708/gotsx/actions/workflows/security.yml/badge.svg)](https://github.com/Shrinivas2708/gotsx/actions/workflows/security.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Write React pages and a Go backend. Ship one file, with no Node in production.
 
 > **Status: early.** The page compiler is being built. There is nothing to use yet.
@@ -13,17 +17,14 @@ Write React pages and a Go backend. Ship one file, with no Node in production.
 
 See [docs/design.md](docs/design.md) for how it works and what comes next.
 
-## Develop
+## Contributing
 
-You need Go 1.27. Node 22 is only needed to rebuild the test files.
+Contributions are welcome, and [CONTRIBUTING.md](CONTRIBUTING.md) explains how to start. Good first
+steps are test cases for React behavior we do not cover yet.
 
-```sh
-make check    # format, vet, test
-make golden   # rebuild expected HTML from real React
-```
-
-Each folder in `testdata/cases` holds a page, its props and the HTML that React renders for it.
+- Found a bug or have an idea? [Open an issue](https://github.com/Shrinivas2708/gotsx/issues/new/choose).
+- Found a vulnerability? Follow [SECURITY.md](SECURITY.md).
 
 ## License
 
-MIT
+[MIT](LICENSE)

@@ -17,26 +17,32 @@ Usage:
 The build and dev commands are not written yet. See docs/design.md.
 `
 
+// release is set by scripts/release.sh.
+var release string
+
 func main() { os.Exit(run(os.Args[1:], os.Stdout, os.Stderr)) }
 
 func run(args []string, stdout, stderr io.Writer) int {
 	if len(args) == 0 {
-		fmt.Fprint(stderr, usage)
+		_, _ = fmt.Fprint(stderr, usage)
 		return 2
 	}
 	switch args[0] {
 	case "version", "--version":
-		fmt.Fprintln(stdout, "gotsx", version())
+		_, _ = fmt.Fprintln(stdout, "gotsx", version())
 	case "help", "--help", "-h":
-		fmt.Fprint(stdout, usage)
+		_, _ = fmt.Fprint(stdout, usage)
 	default:
-		fmt.Fprintf(stderr, "gotsx: unknown command %q\n\n%s", args[0], usage)
+		_, _ = fmt.Fprintf(stderr, "gotsx: unknown command %q\n\n%s", args[0], usage)
 		return 2
 	}
 	return 0
 }
 
 func version() string {
+	if release != "" {
+		return release
+	}
 	if info, ok := debug.ReadBuildInfo(); ok && info.Main.Version != "" {
 		return info.Main.Version
 	}

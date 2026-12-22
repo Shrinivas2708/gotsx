@@ -1,6 +1,8 @@
-.PHONY: check test golden
+.PHONY: check test fuzz lint golden release-build
 
-check: ## format, vet and test
+FUZZTIME ?= 15s
+
+check: ## format, vet and test: run this before a pull request
 	@test -z "$$(gofmt -l .)" || { gofmt -l .; exit 1; }
 	go vet ./...
 	go test ./...
@@ -8,5 +10,15 @@ check: ## format, vet and test
 test:
 	go test ./...
 
+fuzz: ## a short run of every fuzz test
+	go test ./html -run '^$$' -fuzz '^FuzzAppendText$$' -fuzztime $(FUZZTIME)
+	go test ./html -run '^$$' -fuzz '^FuzzAppendNumber$$' -fuzztime $(FUZZTIME)
+
+lint: ## needs golangci-lint v2
+	golangci-lint run
+
 golden: ## rebuild the golden files from real React
-	cd oracle && npm ci --no-audit --no-fund && npm run golden
+	cd oracle && npm ci --ignore-scripts --no-audit --no-fund && npm run golden
+
+release-build: ## build release archives locally without publishing
+	scripts/release.sh v0.0.0-local

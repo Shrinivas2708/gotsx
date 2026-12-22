@@ -1,0 +1,21 @@
+name: Bug report
+description: Something crashes or does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest page, Go code and commands that show the problem.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: Output of `gotsx version` and `go version`, and your operating system.
+    validations: { required: true }

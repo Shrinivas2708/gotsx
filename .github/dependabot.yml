@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: gomod
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      go: { patterns: ["*"] }
+  # A React update can change the golden files. Run `make golden` on its branch.
+  - package-ecosystem: npm
+    directory: /oracle
+    schedule: { interval: weekly }
+    groups:
+      oracle: { patterns: ["*"] }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      actions: { patterns: ["*"] }

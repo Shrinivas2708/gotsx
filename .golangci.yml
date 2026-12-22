@@ -1,0 +1,15 @@
+version: "2"
+linters:
+  # In addition to the default set.
+  enable:
+    - bodyclose
+    - errorlint
+    - gocritic
+    - misspell
+    - nolintlint
+    - revive
+    - unconvert
+    - unparam
+formatters:
+  enable:
+    - gofmt
