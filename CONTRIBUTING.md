@@ -17,9 +17,10 @@ make check
 
 Compiled pages must produce exactly the same HTML as React. To add or fix rendering:
 
-1. Add a folder in `testdata/cases` with `page.tsx` and `props.json`.
-2. Run `make golden`. Real React writes `want.html`. Never edit that file by hand.
-3. Change the code until it matches.
+1. Extend a case in `testdata/cases`, or add one with `page.tsx`, `props.go` and `props.json`, which
+   holds a list of props to try. List new cases in `compiler/compiler_test.go`.
+2. Run `make golden`. Real React writes `want.json`. Never edit that file by hand.
+3. Change the compiler, run `make generate`, and repeat until `make check` passes.
 
 If the compiler cannot handle something safely, it must fall back, not guess.
 [docs/design.md](docs/design.md) explains the design.

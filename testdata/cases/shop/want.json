@@ -1,0 +1,5 @@
+[
+  "<main><h1>Shop &lt;1&gt;</h1><ul><li class=\"row\" style=\"padding:8px\"><a href=\"/p/1\">Tea &amp; cups</a> <b>3.50</b><span>In stock: <!-- -->2</span></li><li class=\"row\" style=\"padding:8px\"><a href=\"/p/2\">Pot</a> <b>12.00</b><em>Sold out</em></li></ul></main>",
+  "<main><h1></h1><ul></ul></main>",
+  "<main><h1>&#x27;q&#x27;</h1><ul><li class=\"row\" style=\"padding:8px\"><a href=\"/p/-1\"></a> <b>0.13</b><em>Sold out</em></li><li class=\"row\" style=\"padding:8px\"><a href=\"/p/9007199254740992\">&lt;b&gt;</a> <b>1e+21</b><span>In stock: <!-- -->1</span></li></ul></main>"
+]

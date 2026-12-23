@@ -1,0 +1,3 @@
+[
+  "<form class=\"a b\" data-id=\"7\" aria-hidden=\"true\"><label for=\"x\" tabindex=\"0\">Name</label><input id=\"x\" type=\"text\" disabled=\"\" value=\"/a?b=1&amp;c=&quot;2&quot;\"/><input type=\"checkbox\" checked=\"\"/><a href=\"/a?b=1&amp;c=&quot;2&quot;\" style=\"margin-top:4px;line-height:1.5;background-color:red;opacity:0\">go</a><br/><button>Save</button></form>"
+]

@@ -1,0 +1,14 @@
+[
+  ["/a?b=1&c=2","/a?b=1&amp;c=2"],
+  ["",""],
+  ["javascript:alert(1)","javascript:throw new Error(&#x27;React has blocked a javascript: URL as a security precaution.&#x27;)"],
+  [" \tJaVa\nScRiPt:x","javascript:throw new Error(&#x27;React has blocked a javascript: URL as a security precaution.&#x27;)"],
+  ["java script:x","java script:x"],
+  ["\u0001javascript:x","javascript:throw new Error(&#x27;React has blocked a javascript: URL as a security precaution.&#x27;)"],
+  ["javascript","javascript"],
+  ["javascripts:x","javascripts:x"],
+  ["https://x.y/javascript:z","https://x.y/javascript:z"],
+  ["java\u0000script:","java\u0000script:"],
+  ["j\ra\tvascript\n:x","javascript:throw new Error(&#x27;React has blocked a javascript: URL as a security precaution.&#x27;)"],
+  ["javaſcript:x","javaſcript:x"]
+]

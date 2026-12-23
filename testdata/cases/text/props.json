@@ -1,1 +1,23 @@
-{"name":"O'Neil \"x\"","count":3,"off":false,"none":null,"empty":""}
+[
+  {
+    "name": "O'Neil \"x\"",
+    "count": 3,
+    "off": false,
+    "none": null,
+    "empty": ""
+  },
+  {
+    "name": "",
+    "count": 0,
+    "off": true,
+    "none": null,
+    "empty": "x"
+  },
+  {
+    "name": " ",
+    "count": -7,
+    "off": false,
+    "none": null,
+    "empty": "<>"
+  }
+]
