@@ -11,6 +11,11 @@ updates:
     schedule: { interval: weekly }
     groups:
       oracle: { patterns: ["*"] }
+  - package-ecosystem: npm
+    directory: /examples/hello
+    schedule: { interval: weekly }
+    groups:
+      example: { patterns: ["*"] }
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }

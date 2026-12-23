@@ -75,8 +75,8 @@ func Find(project string) ([]Page, error) {
 	return pages, nil
 }
 
-// Generate compiles the pages of a project. If any page fails, it reports every
-// failure and writes nothing.
+// Generate compiles the pages of a project and writes the package that serves
+// them. If any page fails, it reports every failure and writes nothing.
 func Generate(project string) ([]Page, error) {
 	project, err := filepath.Abs(project)
 	if err != nil {
@@ -86,14 +86,14 @@ func Generate(project string) ([]Page, error) {
 	if err != nil {
 		return nil, err
 	}
-	props, err := loadProps(project, pages)
+	info, err := loadInfo(project, pages)
 	if err != nil {
 		return nil, err
 	}
 	code := make([][]byte, len(pages))
 	var failed []error
 	for i, p := range pages {
-		code[i], err = compiler.Compile(filepath.Join(p.Dir, pageFile), props[i].Obj().Pkg().Name(), props[i])
+		code[i], err = compiler.Compile(filepath.Join(p.Dir, pageFile), info[i].props.Obj().Pkg().Name(), info[i].props)
 		if err != nil {
 			failed = append(failed, fmt.Errorf("page %s: %w", p.Route, err))
 		}
@@ -101,12 +101,20 @@ func Generate(project string) ([]Page, error) {
 	if len(failed) > 0 {
 		return nil, errors.Join(failed...)
 	}
+	bundles, files, err := bundlePages(project, pages)
+	if err != nil {
+		return nil, err
+	}
+	handler, err := site(pages, info, bundles)
+	if err != nil {
+		return nil, err
+	}
 	for i, p := range pages {
 		if err := write(p.Generated(), code[i]); err != nil {
 			return nil, err
 		}
 	}
-	return pages, nil
+	return pages, writeSite(project, handler, files)
 }
 
 func write(file string, code []byte) error {
@@ -122,8 +130,16 @@ func write(file string, code []byte) error {
 	return os.WriteFile(file, code, 0o644)
 }
 
-// loadProps returns the Props type of every page.
-func loadProps(project string, pages []Page) ([]*types.Named, error) {
+// pageInfo describes the Go package of a page.
+type pageInfo struct {
+	importPath string
+	props      *types.Named
+	load       bool // it has a Load function
+	title      bool // it has a Title function
+}
+
+// loadInfo type-checks the Go package of every page.
+func loadInfo(project string, pages []Page) ([]pageInfo, error) {
 	// Old generated code may not match the current Props, and new pages have
 	// none. This stands in for it, so that the user's own code type-checks.
 	stub := map[string][]byte{}
@@ -173,27 +189,63 @@ func loadProps(project string, pages []Page) ([]*types.Named, error) {
 	if len(failed) > 0 {
 		return nil, errors.Join(failed...)
 	}
-	props := make([]*types.Named, len(pages))
+	info := make([]pageInfo, len(pages))
 	for i, p := range pages {
 		pkg := byDir[p.Dir]
 		if pkg == nil {
 			return nil, fmt.Errorf("page %s: cannot load the Go package in %s", p.Route, p.Dir)
 		}
-		if props[i], err = propsType(pkg.Types); err != nil {
+		if info[i], err = describe(pkg.Types); err != nil {
 			failed = append(failed, fmt.Errorf("page %s: %w", p.Route, err))
 		}
 	}
-	return props, errors.Join(failed...)
+	return info, errors.Join(failed...)
 }
 
-func propsType(pkg *types.Package) (*types.Named, error) {
-	named, ok := pkg.Scope().Lookup("Props").Type().(*types.Named)
-	if ok && named.TypeParams().Len() == 0 {
-		if _, ok := named.Underlying().(*types.Struct); ok {
-			return named, nil
+func describe(pkg *types.Package) (pageInfo, error) {
+	info := pageInfo{importPath: pkg.Path()}
+	if pkg.Name() == "main" {
+		return info, errors.New("package main cannot be a page: use another package name")
+	}
+	props, ok := pkg.Scope().Lookup("Props").Type().(*types.Named)
+	if !ok || props.TypeParams().Len() > 0 || !isStruct(props) {
+		return info, errors.New("Props must be a plain struct type declared in this package")
+	}
+	info.props = props
+	var err error
+	if info.load, err = hasFunc(pkg, "Load", "func(*net/http.Request) (Props, error)"); err != nil {
+		return info, err
+	}
+	info.title, err = hasFunc(pkg, "Title", "func(*Props) string")
+	return info, err
+}
+
+func isStruct(t types.Type) bool {
+	_, ok := t.Underlying().(*types.Struct)
+	return ok
+}
+
+// hasFunc reports whether pkg declares the function, and checks its type.
+func hasFunc(pkg *types.Package, name, want string) (bool, error) {
+	obj := pkg.Scope().Lookup(name)
+	if obj == nil {
+		return false, nil
+	}
+	if sig, ok := obj.Type().(*types.Signature); ok && sig.TypeParams().Len() == 0 {
+		// Print the type without parameter names, to compare it as text.
+		unnamed := func(vars *types.Tuple) *types.Tuple {
+			var list []*types.Var
+			for v := range vars.Variables() {
+				list = append(list, types.NewParam(token.NoPos, nil, "", v.Type()))
+			}
+			return types.NewTuple(list...)
+		}
+		plain := types.NewSignatureType(nil, nil, nil, unnamed(sig.Params()), unnamed(sig.Results()), sig.Variadic())
+		if types.TypeString(plain, types.RelativeTo(pkg)) == want {
+			return true, nil
 		}
 	}
-	return nil, errors.New("Props must be a plain struct type declared in this package")
+	return false, fmt.Errorf("%s must be a %s", name, want)
 }
 
 // packageName reads the package clause of the page's page.go.
