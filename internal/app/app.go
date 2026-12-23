@@ -162,7 +162,7 @@ func loadProps(project string, pages []Page) ([]*types.Named, error) {
 		}
 		for _, e := range pkg.Errors {
 			// The go command repeats type errors in one error without a position.
-			if e.Pos != "-" || len(pkg.Errors) == 1 {
+			if e.Pos != "" || len(pkg.Errors) == 1 {
 				failed = append(failed, e)
 			}
 		}

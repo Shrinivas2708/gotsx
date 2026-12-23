@@ -106,6 +106,9 @@ func TestGenerateErrors(t *testing.T) {
 			if err == nil {
 				t.Fatal("no error")
 			}
+			if name == "Go error" && strings.Count(err.Error(), "page.go:5:13") != 1 {
+				t.Errorf("reported more than once: %v", err)
+			}
 			for _, w := range c.want {
 				if !strings.Contains(err.Error(), w) {
 					t.Errorf("no %q in: %v", w, err)
