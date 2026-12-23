@@ -16,6 +16,8 @@ func TestRun(t *testing.T) {
 		{nil, 2, "", "Usage:"},
 		{[]string{"help"}, 0, "Usage:", ""},
 		{[]string{"version"}, 0, "gotsx ", ""},
+		{[]string{"generate", "no-such-project"}, 1, "", "does not exist"},
+		{[]string{"generate", "a", "b"}, 2, "", "Usage:"},
 		{[]string{"nope"}, 2, "", `unknown command "nope"`},
 	} {
 		var out, err bytes.Buffer

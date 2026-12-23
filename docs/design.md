@@ -24,9 +24,23 @@ for now the compiler reports what it does not support, with the file and line.
 | --- | --- |
 | `cmd/gotsx` | The command line tool |
 | `compiler` | Turns a page into Go code |
+| `internal/app` | Finds the pages of a project and compiles them |
 | `html` | Runtime called by compiled pages: escaping and number formatting |
 | `oracle` | Node script that renders the test cases with React. Tests only |
 | `testdata` | Pages, props and expected output |
+
+## Project layout
+
+```
+app/
+  page.tsx        the page at /
+  page.go         its Go package, which declares `type Props struct`
+  page_gen.go     written by gotsx generate
+  blog/page.tsx   the page at /blog
+```
+
+Each folder is an ordinary Go package. If one page fails, nothing is written and every problem is
+listed. Folders that the go command ignores, such as `_drafts`, are skipped.
 
 ## What the compiler supports
 
@@ -45,6 +59,7 @@ must encode it as `[]`.
 - [x] Compile the `shop`, `text`, `compose` and `features` cases
 - [ ] Compile form elements and images (`attrs`), dynamic style strings, `filter`, optional chaining
 - [ ] JavaScript engine fallback
-- [ ] `page.tsx` and `page.go` routing, hydration
+- [x] `gotsx generate` for every page of a project
+- [ ] Server: routing, loading data, hydration
 - [ ] `gotsx dev` and `gotsx build`, with a demo app
 - [ ] Later: streaming, static pages, TypeScript routes
