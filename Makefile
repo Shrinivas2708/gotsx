@@ -1,4 +1,4 @@
-.PHONY: generate check test fuzz lint golden release-build
+.PHONY: example generate check test fuzz lint golden release-build
 
 FUZZTIME ?= 15s
 
@@ -22,6 +22,11 @@ golden: ## rebuild the golden files from real React
 
 generate: ## recompile the test pages after a compiler change
 	go test ./compiler -run TestMatchesReact -update
+
+example: ## build the example app and test it in Chrome (set CHROME to use another browser)
+	go build -o bin/gotsx ./cmd/gotsx
+	cd examples/hello && npm ci --ignore-scripts --no-audit --no-fund && ../../bin/gotsx generate && \
+		go mod tidy -diff && go vet ./... && go build -o hello . && ./test.sh
 
 release-build: ## build release archives locally without publishing
 	scripts/release.sh v0.0.0-local
