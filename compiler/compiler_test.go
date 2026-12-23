@@ -101,7 +101,7 @@ func TestUnsupported(t *testing.T) {
 		{`export default (p: any) => <img src={p.name} />`, "<img> is not supported"},
 		{`export default (p: any) => <p dangerouslySetInnerHTML={{ __html: p.name }} />`, "dangerouslySetInnerHTML"},
 		{`export default (p: any) => <p {...p} />`, "spreading"},
-		{`export default (p: any) => <p>{p.nmae}</p>`, `no JSON field "nmae"`},
+		{`export default (p: any) => <p>{p.missing}</p>`, `no JSON field "missing"`},
 		{`export default (p: any) => <p>{p.Name}</p>`, `no JSON field "Name"`},
 		{`export default (p: any) => <p>{p.plus}</p>`, `"omitempty"`},
 		{`export default (p: any) => <p>{p.next.name}</p>`, "may be null"},
