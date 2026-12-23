@@ -1,0 +1,3953 @@
+[
+ {
+  "title": "javascript:alert(1)",
+  "sub": "<i>&\"'",
+  "score": 1e-07,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "",
+   "line\nbreak"
+  ],
+  "nums": [
+   0
+  ],
+  "groups": []
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "/x?a=1&b=2",
+  "score": 1,
+  "count": 1,
+  "on": true,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   ""
+  ],
+  "nums": [
+   0,
+   0.5,
+   0
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "a",
+  "score": -0.25,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": 1,
+  "tags": [],
+  "nums": [
+   0.1
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "0",
+      "n": -5
+     }
+    ]
+   },
+   {
+    "name": "0",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "नमस्ते 👋",
+  "score": 1,
+  "count": -5,
+  "on": true,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   " sp ",
+   "a",
+   "a"
+  ],
+  "nums": [
+   -1,
+   1e+21,
+   -1
+  ],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": true,
+    "items": [
+     {
+      "label": "a",
+      "n": -5
+     },
+     {
+      "label": "javascript:alert(1)",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": null,
+  "score": 0.1,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   "0",
+   "a"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": false,
+    "items": [
+     {
+      "label": "0",
+      "n": 2
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": 1000000
+     }
+    ]
+   },
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "0",
+  "score": 0,
+  "count": 1,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "/x?a=1&b=2",
+   "0",
+   "a"
+  ],
+  "nums": [
+   0.1
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "line\nbreak",
+  "score": 2.5,
+  "count": 1000000,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "<i>&\"'"
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "नमस्ते 👋",
+  "score": 3.14159,
+  "count": 1,
+  "on": true,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   " sp ",
+   ""
+  ],
+  "nums": [
+   1e-07
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 1000000
+     }
+    ]
+   },
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": "",
+      "n": 3
+     },
+     {
+      "label": "line\nbreak",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "/x?a=1&b=2",
+  "score": 1e-07,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": 3,
+  "tags": [],
+  "nums": [
+   0.1
+  ],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": "javascript:alert(1)",
+  "score": -0.25,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "",
+   "a"
+  ],
+  "nums": [
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": false,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "a",
+  "score": 0.1,
+  "count": 3,
+  "on": true,
+  "admin": true,
+  "limit": 2,
+  "tags": [],
+  "nums": [
+   123456.789,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "javascript:alert(1)",
+  "score": -1,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [],
+  "nums": [
+   100,
+   1e+21
+  ],
+  "groups": []
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "नमस्ते 👋",
+  "score": 100,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   123456.789,
+   0.5,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "0",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "",
+    "open": false,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "0",
+  "score": 123456.789,
+  "count": 2,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [],
+  "nums": [
+   0.1
+  ],
+  "groups": []
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "नमस्ते 👋",
+  "score": 0.1,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "javascript:alert(1)",
+   "a",
+   "a"
+  ],
+  "nums": [
+   123456.789,
+   0.5,
+   0.1
+  ],
+  "groups": []
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": null,
+  "score": 1e+21,
+  "count": 0,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "/x?a=1&b=2",
+   "a",
+   "<i>&\"'"
+  ],
+  "nums": [
+   -1
+  ],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": null,
+  "score": 0.1,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "<i>&\"'",
+   "line\nbreak"
+  ],
+  "nums": [
+   0
+  ],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": "line\nbreak",
+  "score": 123456.789,
+  "count": 1,
+  "on": true,
+  "admin": false,
+  "limit": 3,
+  "tags": [],
+  "nums": [
+   0.5,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": [
+     {
+      "label": " sp ",
+      "n": -5
+     }
+    ]
+   },
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "0",
+  "score": 3.14159,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "line\nbreak"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "<i>&\"'",
+  "score": 0.1,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [
+   "a",
+   "line\nbreak",
+   ""
+  ],
+  "nums": [
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": false,
+    "items": [
+     {
+      "label": "0",
+      "n": -5
+     },
+     {
+      "label": "",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "javascript:alert(1)",
+  "score": -0.25,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   "line\nbreak",
+   "line\nbreak",
+   "0"
+  ],
+  "nums": [
+   123456.789
+  ],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "0",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "0",
+  "score": 1e+21,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "a",
+   "<i>&\"'"
+  ],
+  "nums": [
+   -1,
+   2.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": "नमस्ते 👋",
+  "score": 123456.789,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   1e+21,
+   1e-07,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "0",
+  "score": 0.1,
+  "count": 1000000,
+  "on": true,
+  "admin": true,
+  "limit": -5,
+  "tags": [],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": "a",
+  "score": 2.5,
+  "count": 2,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   1e-07,
+   -1
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 0
+     },
+     {
+      "label": " sp ",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": " sp ",
+  "sub": "",
+  "score": 3.14159,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [],
+  "nums": [
+   1,
+   0.1
+  ],
+  "groups": []
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "line\nbreak",
+  "score": 1e-07,
+  "count": 2,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [],
+  "nums": [
+   2.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "नमस्ते 👋",
+  "score": 2.5,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   "line\nbreak",
+   "<i>&\"'",
+   " sp "
+  ],
+  "nums": [
+   0,
+   2.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "",
+  "score": 123456.789,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "0"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": -5
+     },
+     {
+      "label": " sp ",
+      "n": 1000000
+     }
+    ]
+   },
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": [
+     {
+      "label": "नमस्ते 👋",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "/x?a=1&b=2",
+  "score": 1e+21,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   "<i>&\"'",
+   "",
+   "a"
+  ],
+  "nums": [
+   100,
+   3.14159,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "0",
+    "open": true,
+    "items": [
+     {
+      "label": "0",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": " sp ",
+  "sub": "javascript:alert(1)",
+  "score": 1e+21,
+  "count": -5,
+  "on": true,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   0
+  ],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "नमस्ते 👋",
+  "score": 100,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "",
+   "/x?a=1&b=2",
+   ""
+  ],
+  "nums": [
+   2.5,
+   3.14159
+  ],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": null,
+  "score": 100,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "0",
+   "<i>&\"'"
+  ],
+  "nums": [
+   123456.789,
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 1000000
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": 1000000
+     }
+    ]
+   },
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": -5
+     },
+     {
+      "label": "",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "a",
+  "score": 0,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   "0",
+   "line\nbreak",
+   ""
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "name": "0",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": -5
+     },
+     {
+      "label": "a",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "a",
+  "score": 123456.789,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   123456.789
+  ],
+  "groups": [
+   {
+    "name": "0",
+    "open": true,
+    "items": [
+     {
+      "label": "a",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "name": " sp ",
+    "open": false,
+    "items": [
+     {
+      "label": "नमस्ते 👋",
+      "n": 0
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": " sp ",
+  "sub": null,
+  "score": 123456.789,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "",
+   "0",
+   " sp "
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "name": "0",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "नमस्ते 👋",
+  "score": 2.5,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": null,
+  "tags": [],
+  "nums": [
+   2.5,
+   1e-07,
+   0.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": null,
+  "score": 1,
+  "count": 1,
+  "on": false,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   "line\nbreak"
+  ],
+  "nums": [
+   1,
+   123456.789
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "",
+  "score": 0.1,
+  "count": 1000000,
+  "on": true,
+  "admin": true,
+  "limit": 2,
+  "tags": [
+   "javascript:alert(1)",
+   "/x?a=1&b=2",
+   "javascript:alert(1)"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "",
+  "score": 123456.789,
+  "count": 2,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [],
+  "nums": [
+   1e-07,
+   2.5
+  ],
+  "groups": []
+ },
+ {
+  "title": " sp ",
+  "sub": "a",
+  "score": 0,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   "/x?a=1&b=2",
+   "line\nbreak"
+  ],
+  "nums": [
+   0.5,
+   1e+21
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": false,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": -5
+     },
+     {
+      "label": "line\nbreak",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "",
+  "score": 123456.789,
+  "count": 3,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   "",
+   "line\nbreak",
+   "<i>&\"'"
+  ],
+  "nums": [
+   0.1
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": " sp ",
+  "score": 0.1,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": 2,
+  "tags": [],
+  "nums": [
+   100
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "0",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "line\nbreak",
+  "score": 0.5,
+  "count": 1,
+  "on": true,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   "नमस्ते 👋",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   -0.25,
+   0.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "/x?a=1&b=2",
+  "score": 1e-07,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [],
+  "nums": [
+   2.5,
+   -0.25,
+   1e+21
+  ],
+  "groups": []
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "line\nbreak",
+  "score": 3.14159,
+  "count": 1,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "0",
+   "/x?a=1&b=2",
+   " sp "
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "/x?a=1&b=2",
+  "score": 123456.789,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   "line\nbreak",
+   "0",
+   "0"
+  ],
+  "nums": [
+   1
+  ],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "<i>&\"'",
+  "score": 100,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "नमस्ते 👋",
+  "score": -0.25,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": 2,
+  "tags": [
+   "line\nbreak",
+   "/x?a=1&b=2"
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": " sp ",
+  "score": 100,
+  "count": -5,
+  "on": true,
+  "admin": true,
+  "limit": 0,
+  "tags": [],
+  "nums": [
+   0.1,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "नमस्ते 👋",
+  "score": 0,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": 0,
+  "tags": [
+   "0"
+  ],
+  "nums": [
+   1,
+   2.5,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "0",
+    "open": true,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "नमस्ते 👋",
+  "score": 0,
+  "count": 2,
+  "on": false,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   "नमस्ते 👋",
+   " sp ",
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   0.1
+  ],
+  "groups": []
+ },
+ {
+  "title": " sp ",
+  "sub": " sp ",
+  "score": 1,
+  "count": -5,
+  "on": true,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "/x?a=1&b=2",
+   "",
+   "<i>&\"'"
+  ],
+  "nums": [
+   0,
+   0.5,
+   0
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": 1
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "javascript:alert(1)",
+  "score": 0.5,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [],
+  "nums": [
+   3.14159,
+   123456.789
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "",
+  "sub": "a",
+  "score": 2.5,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   2.5,
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "0",
+  "score": 0.5,
+  "count": 2,
+  "on": false,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   "0",
+   ""
+  ],
+  "nums": [
+   0.5,
+   3.14159,
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "",
+  "score": 0.1,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [],
+  "nums": [
+   1e+21,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 2
+     },
+     {
+      "label": " sp ",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "",
+  "score": 0.5,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "/x?a=1&b=2",
+   "0"
+  ],
+  "nums": [
+   0.1
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": " sp ",
+  "score": 123456.789,
+  "count": 1,
+  "on": false,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   "javascript:alert(1)",
+   "a",
+   "line\nbreak"
+  ],
+  "nums": [
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "/x?a=1&b=2",
+  "score": 1,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": " sp ",
+  "sub": null,
+  "score": 1,
+  "count": 1,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   1e-07
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": [
+     {
+      "label": "a",
+      "n": 2
+     },
+     {
+      "label": " sp ",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": " sp ",
+  "sub": "javascript:alert(1)",
+  "score": 2.5,
+  "count": 1000000,
+  "on": true,
+  "admin": true,
+  "limit": 2,
+  "tags": [
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": "a",
+      "n": 1000000
+     },
+     {
+      "label": "0",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "",
+  "score": 0.1,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "नमस्ते 👋",
+   "a"
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "a",
+  "score": 1e+21,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "",
+  "score": 1e+21,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [],
+  "nums": [
+   0
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "a",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "<i>&\"'",
+  "score": 3.14159,
+  "count": -5,
+  "on": true,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   " sp ",
+   " sp ",
+   "/x?a=1&b=2"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": null,
+  "score": 0.5,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": 0,
+  "tags": [
+   "<i>&\"'",
+   "/x?a=1&b=2",
+   "a"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "",
+  "score": 0,
+  "count": -5,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [],
+  "nums": [
+   123456.789,
+   100
+  ],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "javascript:alert(1)",
+  "score": 2.5,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "0",
+   "नमस्ते 👋",
+   " sp "
+  ],
+  "nums": [
+   0
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": 0
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": null,
+  "score": 1e-07,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   ""
+  ],
+  "nums": [
+   100,
+   -1,
+   1e-07
+  ],
+  "groups": [
+   {
+    "name": "a",
+    "open": true,
+    "items": [
+     {
+      "label": "नमस्ते 👋",
+      "n": 0
+     },
+     {
+      "label": "line\nbreak",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "",
+  "sub": null,
+  "score": 1e+21,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   " sp ",
+   "नमस्ते 👋",
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   3.14159,
+   1e+21,
+   0.1
+  ],
+  "groups": [
+   {
+    "name": "0",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "0",
+    "open": true,
+    "items": [
+     {
+      "label": "0",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "/x?a=1&b=2",
+  "score": 1,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   "line\nbreak",
+   "line\nbreak",
+   ""
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 1000000
+     },
+     {
+      "label": "line\nbreak",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "name": "",
+    "open": false,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": null,
+  "score": 123456.789,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "<i>&\"'",
+   "नमस्ते 👋"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": true,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 3
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "0",
+  "score": 0.5,
+  "count": -5,
+  "on": true,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [
+   "",
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": " sp ",
+  "sub": null,
+  "score": 1e+21,
+  "count": 3,
+  "on": true,
+  "admin": false,
+  "limit": 1,
+  "tags": [],
+  "nums": [
+   0.1,
+   100
+  ],
+  "groups": [
+   {
+    "name": "a",
+    "open": true,
+    "items": [
+     {
+      "label": "/x?a=1&b=2",
+      "n": 1000000
+     },
+     {
+      "label": "javascript:alert(1)",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 2
+     },
+     {
+      "label": "javascript:alert(1)",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "नमस्ते 👋",
+  "score": -1,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   "javascript:alert(1)",
+   ""
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": " sp ",
+  "score": -0.25,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "0"
+  ],
+  "nums": [
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": -5
+     },
+     {
+      "label": "नमस्ते 👋",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": " sp ",
+  "sub": null,
+  "score": -1,
+  "count": 1,
+  "on": true,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   ""
+  ],
+  "nums": [
+   123456.789
+  ],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": "a",
+  "score": 1,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   " sp ",
+   "",
+   ""
+  ],
+  "nums": [
+   -0.25,
+   3.14159
+  ],
+  "groups": [
+   {
+    "name": "0",
+    "open": false,
+    "items": [
+     {
+      "label": "0",
+      "n": 1
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "name": "",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "<i>&\"'",
+  "score": 0.5,
+  "count": 1,
+  "on": true,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "<i>&\"'"
+  ],
+  "nums": [
+   0.5,
+   100,
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": -5
+     }
+    ]
+   },
+   {
+    "name": " sp ",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": 1000000
+     },
+     {
+      "label": "0",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "",
+  "score": 1e-07,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "नमस्ते 👋"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": " sp ",
+  "score": 123456.789,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   " sp ",
+   "नमस्ते 👋"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 1
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "/x?a=1&b=2",
+  "score": 3.14159,
+  "count": 1000000,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "line\nbreak",
+   "",
+   ""
+  ],
+  "nums": [
+   123456.789,
+   0.5,
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": [
+     {
+      "label": "a",
+      "n": -5
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "",
+  "sub": "",
+  "score": 1,
+  "count": 0,
+  "on": false,
+  "admin": true,
+  "limit": 2,
+  "tags": [],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": null,
+  "score": 3.14159,
+  "count": 0,
+  "on": false,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "नमस्ते 👋",
+   "line\nbreak"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": null,
+  "score": 3.14159,
+  "count": 2,
+  "on": true,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "javascript:alert(1)",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   2.5,
+   0,
+   1e+21
+  ],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "0",
+  "score": 2.5,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "line\nbreak",
+   "a",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   123456.789,
+   0,
+   100
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": " sp ",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "नमस्ते 👋",
+  "score": 2.5,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "0"
+  ],
+  "nums": [
+   100,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "0",
+  "score": 123456.789,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [],
+  "nums": [
+   1e-07,
+   123456.789,
+   1
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "line\nbreak",
+  "score": -1,
+  "count": 3,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "line\nbreak"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "<i>&\"'",
+  "score": 0.1,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   3.14159,
+   123456.789,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 1000000
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "नमस्ते 👋",
+  "score": 2.5,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   -1
+  ],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": null,
+  "score": 1,
+  "count": 2,
+  "on": true,
+  "admin": true,
+  "limit": 0,
+  "tags": [],
+  "nums": [
+   1e-07,
+   123456.789,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": " sp ",
+    "open": false,
+    "items": [
+     {
+      "label": "",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "/x?a=1&b=2",
+  "score": 123456.789,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   "<i>&\"'"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": true,
+    "items": [
+     {
+      "label": "a",
+      "n": 3
+     },
+     {
+      "label": "नमस्ते 👋",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": " sp ",
+  "score": 1e-07,
+  "count": 3,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "javascript:alert(1)"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "0",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "",
+  "sub": " sp ",
+  "score": 100,
+  "count": 1,
+  "on": true,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   "a",
+   "0"
+  ],
+  "nums": [
+   123456.789
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "0",
+  "score": 0.5,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "",
+   " sp "
+  ],
+  "nums": [
+   1e-07,
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "a",
+  "score": 1e-07,
+  "count": 3,
+  "on": false,
+  "admin": false,
+  "limit": -5,
+  "tags": [],
+  "nums": [
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": [
+     {
+      "label": "नमस्ते 👋",
+      "n": 3
+     },
+     {
+      "label": "0",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "0",
+  "score": 3.14159,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "/x?a=1&b=2",
+   "0"
+  ],
+  "nums": [
+   100,
+   3.14159
+  ],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": "javascript:alert(1)",
+  "score": 0.5,
+  "count": 2,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "0"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": true,
+    "items": [
+     {
+      "label": " sp ",
+      "n": 2
+     },
+     {
+      "label": "0",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "<i>&\"'",
+  "score": 2.5,
+  "count": 3,
+  "on": true,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [
+   "line\nbreak"
+  ],
+  "nums": [
+   3.14159,
+   -0.25
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "नमस्ते 👋",
+  "score": 1,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "<i>&\"'"
+  ],
+  "nums": [
+   1e+21,
+   -1,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": [
+     {
+      "label": "a",
+      "n": 1000000
+     },
+     {
+      "label": "line\nbreak",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": " sp ",
+  "sub": "नमस्ते 👋",
+  "score": 0.1,
+  "count": 1000000,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [],
+  "nums": [],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "0",
+  "score": 100,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "0"
+  ],
+  "nums": [
+   100
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "0",
+      "n": 1000000
+     }
+    ]
+   },
+   {
+    "name": "0",
+    "open": false,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": null,
+  "score": 1,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": 0,
+  "tags": [],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "",
+  "sub": "नमस्ते 👋",
+  "score": 123456.789,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   "0",
+   "line\nbreak"
+  ],
+  "nums": [
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": 2
+     },
+     {
+      "label": " sp ",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "/x?a=1&b=2",
+  "score": 1e+21,
+  "count": -5,
+  "on": false,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [
+   "0"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "",
+  "score": 1e-07,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": 0,
+  "tags": [
+   " sp ",
+   "a",
+   ""
+  ],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": null,
+  "score": 3.14159,
+  "count": 0,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "a"
+  ],
+  "nums": [
+   0
+  ],
+  "groups": [
+   {
+    "name": "0",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "a",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "a",
+  "score": 3.14159,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   " sp ",
+   "<i>&\"'"
+  ],
+  "nums": [
+   0,
+   1e+21,
+   0
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": 0
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "0",
+  "score": 1,
+  "count": 0,
+  "on": false,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "/x?a=1&b=2",
+   "line\nbreak",
+   "a"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "0",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "a",
+  "score": 0.5,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "<i>&\"'",
+   "",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   123456.789
+  ],
+  "groups": []
+ },
+ {
+  "title": " sp ",
+  "sub": null,
+  "score": 100,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [],
+  "nums": [],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "",
+  "score": 3.14159,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   "<i>&\"'",
+   "0"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "0",
+      "n": 3
+     },
+     {
+      "label": "<i>&\"'",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "javascript:alert(1)",
+  "score": 3.14159,
+  "count": 1,
+  "on": false,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   " sp ",
+   "javascript:alert(1)",
+   " sp "
+  ],
+  "nums": [
+   0,
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "",
+      "n": 1
+     },
+     {
+      "label": " sp ",
+      "n": -5
+     }
+    ]
+   },
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "/x?a=1&b=2",
+  "score": 3.14159,
+  "count": 3,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   2.5,
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": " sp ",
+  "score": -1,
+  "count": -5,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "line\nbreak",
+   "a"
+  ],
+  "nums": [
+   1e-07,
+   0.5,
+   123456.789
+  ],
+  "groups": []
+ },
+ {
+  "title": " sp ",
+  "sub": null,
+  "score": 0,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [],
+  "nums": [
+   0.1,
+   100,
+   1
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "line\nbreak",
+  "score": -0.25,
+  "count": 1,
+  "on": true,
+  "admin": true,
+  "limit": 2,
+  "tags": [
+   "javascript:alert(1)",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   100,
+   -1,
+   0.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": "javascript:alert(1)",
+  "score": 1,
+  "count": 2,
+  "on": false,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   100,
+   -0.25
+  ],
+  "groups": []
+ },
+ {
+  "title": "a",
+  "sub": "",
+  "score": 0.5,
+  "count": -5,
+  "on": true,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   "/x?a=1&b=2",
+   "a"
+  ],
+  "nums": [
+   -0.25,
+   -0.25,
+   -1
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "a",
+  "score": 0,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "a",
+   "/x?a=1&b=2",
+   "a"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "a",
+      "n": 1000000
+     },
+     {
+      "label": "line\nbreak",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "0",
+  "score": -1,
+  "count": 2,
+  "on": false,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   ""
+  ],
+  "nums": [
+   1e+21,
+   0
+  ],
+  "groups": [
+   {
+    "name": "",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": " sp ",
+    "open": false,
+    "items": [
+     {
+      "label": "0",
+      "n": 0
+     },
+     {
+      "label": "a",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "",
+  "score": 0.5,
+  "count": 1000000,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [],
+  "nums": [
+   1e+21,
+   1e+21,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "a",
+    "open": true,
+    "items": [
+     {
+      "label": "<i>&\"'",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "<i>&\"'",
+  "score": 3.14159,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": 0,
+  "tags": [
+   "नमस्ते 👋"
+  ],
+  "nums": [],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "0",
+    "open": false,
+    "items": [
+     {
+      "label": "",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "0",
+  "score": 1e+21,
+  "count": 2,
+  "on": false,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   123456.789
+  ],
+  "groups": []
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "0",
+  "score": 100,
+  "count": 1,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "नमस्ते 👋",
+   "<i>&\"'",
+   ""
+  ],
+  "nums": [
+   -0.25,
+   2.5
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "0",
+  "score": 0.1,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   " sp ",
+   "a",
+   " sp "
+  ],
+  "nums": [
+   1e+21
+  ],
+  "groups": [
+   {
+    "name": " sp ",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "/x?a=1&b=2",
+  "score": 2.5,
+  "count": 3,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   ""
+  ],
+  "nums": [
+   100,
+   1e+21,
+   100
+  ],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": "",
+  "score": 100,
+  "count": 2,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   " sp "
+  ],
+  "nums": [
+   -1
+  ],
+  "groups": []
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "नमस्ते 👋",
+  "score": 123456.789,
+  "count": 1,
+  "on": true,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   " sp ",
+   "<i>&\"'",
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 3
+     },
+     {
+      "label": "",
+      "n": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "javascript:alert(1)",
+  "score": 2.5,
+  "count": 1000000,
+  "on": false,
+  "admin": true,
+  "limit": 0,
+  "tags": [
+   "0",
+   "<i>&\"'",
+   " sp "
+  ],
+  "nums": [
+   -1
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": -5
+     },
+     {
+      "label": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": "a",
+      "n": 0
+     },
+     {
+      "label": "javascript:alert(1)",
+      "n": 1000000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "नमस्ते 👋",
+  "sub": "javascript:alert(1)",
+  "score": 123456.789,
+  "count": 3,
+  "on": false,
+  "admin": false,
+  "limit": -5,
+  "tags": [],
+  "nums": [
+   0.1,
+   100,
+   0
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "a",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "a",
+  "score": 2.5,
+  "count": 2,
+  "on": false,
+  "admin": false,
+  "limit": 0,
+  "tags": [],
+  "nums": [
+   2.5
+  ],
+  "groups": []
+ },
+ {
+  "title": "0",
+  "sub": "line\nbreak",
+  "score": 0.5,
+  "count": 1000000,
+  "on": true,
+  "admin": true,
+  "limit": 1,
+  "tags": [
+   ""
+  ],
+  "nums": [
+   1,
+   0.1
+  ],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": "a",
+  "score": 1e-07,
+  "count": 1,
+  "on": false,
+  "admin": true,
+  "limit": 3,
+  "tags": [
+   "0"
+  ],
+  "nums": [
+   -1,
+   0,
+   3.14159
+  ],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 0
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "javascript:alert(1)",
+  "sub": "javascript:alert(1)",
+  "score": 1e-07,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": 1000000,
+  "tags": [
+   "line\nbreak",
+   "",
+   "javascript:alert(1)"
+  ],
+  "nums": [
+   3.14159
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": [
+     {
+      "label": "",
+      "n": 2
+     },
+     {
+      "label": "a",
+      "n": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "a",
+  "score": 1e+21,
+  "count": 3,
+  "on": true,
+  "admin": false,
+  "limit": 3,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   0.1,
+   3.14159,
+   0
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": null,
+  "score": -0.25,
+  "count": 2,
+  "on": false,
+  "admin": false,
+  "limit": 0,
+  "tags": [],
+  "nums": [
+   1,
+   100
+  ],
+  "groups": []
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "नमस्ते 👋",
+  "score": 0,
+  "count": 2,
+  "on": true,
+  "admin": true,
+  "limit": 2,
+  "tags": [],
+  "nums": [],
+  "groups": [
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "0",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "a",
+  "score": 100,
+  "count": 1,
+  "on": false,
+  "admin": false,
+  "limit": -5,
+  "tags": [
+   "नमस्ते 👋",
+   "a"
+  ],
+  "nums": [
+   0.1,
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": false,
+    "items": []
+   },
+   {
+    "name": "line\nbreak",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "0",
+  "sub": "0",
+  "score": 2.5,
+  "count": 0,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "",
+   "javascript:alert(1)",
+   "<i>&\"'"
+  ],
+  "nums": [
+   1e+21
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": [
+     {
+      "label": "नमस्ते 👋",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "name": "",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": "a",
+  "score": -0.25,
+  "count": 2,
+  "on": true,
+  "admin": true,
+  "limit": null,
+  "tags": [
+   "javascript:alert(1)",
+   "a",
+   "line\nbreak"
+  ],
+  "nums": [
+   3.14159
+  ],
+  "groups": [
+   {
+    "name": "<i>&\"'",
+    "open": true,
+    "items": [
+     {
+      "label": "javascript:alert(1)",
+      "n": 1
+     },
+     {
+      "label": "नमस्ते 👋",
+      "n": -5
+     }
+    ]
+   },
+   {
+    "name": " sp ",
+    "open": false,
+    "items": [
+     {
+      "label": "a",
+      "n": 1000000
+     },
+     {
+      "label": "0",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "<i>&\"'",
+  "sub": "/x?a=1&b=2",
+  "score": 1,
+  "count": 0,
+  "on": true,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "/x?a=1&b=2",
+   "<i>&\"'",
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   -0.25,
+   -0.25
+  ],
+  "groups": []
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "0",
+  "score": 123456.789,
+  "count": 3,
+  "on": true,
+  "admin": true,
+  "limit": 1000000,
+  "tags": [
+   "line\nbreak",
+   "line\nbreak",
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   0,
+   123456.789
+  ],
+  "groups": [
+   {
+    "name": "/x?a=1&b=2",
+    "open": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "line\nbreak",
+  "sub": " sp ",
+  "score": -1,
+  "count": 3,
+  "on": false,
+  "admin": false,
+  "limit": 1,
+  "tags": [
+   "javascript:alert(1)",
+   "नमस्ते 👋"
+  ],
+  "nums": [
+   0.5,
+   1e-07
+  ],
+  "groups": []
+ },
+ {
+  "title": "",
+  "sub": "",
+  "score": 2.5,
+  "count": -5,
+  "on": false,
+  "admin": true,
+  "limit": -5,
+  "tags": [
+   "line\nbreak",
+   "line\nbreak",
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   0.1,
+   1e+21,
+   0
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "a",
+    "open": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "title": "/x?a=1&b=2",
+  "sub": "javascript:alert(1)",
+  "score": 100,
+  "count": 3,
+  "on": false,
+  "admin": false,
+  "limit": 2,
+  "tags": [
+   "/x?a=1&b=2"
+  ],
+  "nums": [
+   1e-07,
+   0.1,
+   -0.25
+  ],
+  "groups": [
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "a",
+      "n": 1
+     },
+     {
+      "label": "javascript:alert(1)",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "name": "javascript:alert(1)",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "a",
+  "sub": null,
+  "score": 2.5,
+  "count": 1000000,
+  "on": true,
+  "admin": false,
+  "limit": null,
+  "tags": [
+   "line\nbreak"
+  ],
+  "nums": [
+   100,
+   0.5
+  ],
+  "groups": [
+   {
+    "name": "नमस्ते 👋",
+    "open": true,
+    "items": []
+   },
+   {
+    "name": "a",
+    "open": true,
+    "items": [
+     {
+      "label": "",
+      "n": 1000000
+     },
+     {
+      "label": "/x?a=1&b=2",
+      "n": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "",
+  "sub": " sp ",
+  "score": 123456.789,
+  "count": 1000000,
+  "on": false,
+  "admin": false,
+  "limit": null,
+  "tags": [],
+  "nums": [],
+  "groups": [
+   {
+    "name": "",
+    "open": true,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": -5
+     }
+    ]
+   },
+   {
+    "name": " sp ",
+    "open": false,
+    "items": [
+     {
+      "label": "line\nbreak",
+      "n": 1
+     },
+     {
+      "label": "नमस्ते 👋",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ }
+]

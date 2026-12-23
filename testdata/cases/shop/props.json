@@ -1,1 +1,40 @@
-{"title":"Shop <1>","items":[{"id":1,"name":"Tea & cups","price":3.5,"stock":2},{"id":2,"name":"Pot","price":12,"stock":0}]}
+[
+  {
+    "title": "Shop <1>",
+    "items": [
+      {
+        "id": 1,
+        "name": "Tea & cups",
+        "price": 3.5,
+        "stock": 2
+      },
+      {
+        "id": 2,
+        "name": "Pot",
+        "price": 12,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "title": "",
+    "items": []
+  },
+  {
+    "title": "'q'",
+    "items": [
+      {
+        "id": -1,
+        "name": "",
+        "price": 0.125,
+        "stock": -3
+      },
+      {
+        "id": 9007199254740993,
+        "name": "<b>",
+        "price": 1e+21,
+        "stock": 1
+      }
+    ]
+  }
+]

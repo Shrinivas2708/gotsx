@@ -6,5 +6,5 @@
 
 - [ ] `make check` passes
 - [ ] New behavior has a test. Rendering changes have a case in `testdata/cases`
-- [ ] `want.html` files were made with `make golden`, not edited by hand
+- [ ] `want.json` files were made with `make golden`, not edited by hand
 - [ ] Docs and `CHANGELOG.md` are updated if users will notice the change

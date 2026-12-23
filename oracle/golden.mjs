@@ -20,7 +20,8 @@ for (const name of readdirSync(new URL("cases/", testdata)).sort()) {
   });
   const { default: Page } = await import(pathToFileURL(outfile).href);
   const props = JSON.parse(readFileSync(new URL("props.json", dir), "utf8"));
-  writeFileSync(new URL("want.html", dir), renderToString(createElement(Page, props)) + "\n");
+  const want = props.map(p => renderToString(createElement(Page, p)));
+  writeFileSync(new URL("want.json", dir), JSON.stringify(want, null, 2) + "\n");
 }
 
 const pairs = (file, list) =>
@@ -33,3 +34,11 @@ const numbers = ["0", "-0", "1", "-1.5", "0.1", "1.37", "100", "123456789", "0.0
   "1.25e-300", "1e20", "123456789012345680000", "1e21", "1.5e21", "-1e21", "1e100", "9007199254740993", "5e-324",
   "1.7976931348623157e308", "0.30000000000000004", "NaN", "Infinity", "-Infinity"];
 pairs("numbers.json", numbers.map(s => [s, String(Number(s))]));
+
+const fixed = [];
+for (const s of ["0", "-0", "0.5", "1.5", "2.5", "-2.5", "0.05", "1.005", "1.25", "8.345", "-0.001", "9.995", "99.5", "0.125", "-0.375", "1e21", "123456789.125", "5e-324", "NaN"])
+  for (const digits of [0, 1, 2, 5]) fixed.push([s, digits, Number(s).toFixed(digits)]);
+pairs("fixed.json", fixed);
+
+const urls = ["/a?b=1&c=2", "", "javascript:alert(1)", " \tJaVa\nScRiPt:x", "java script:x", "\u0001javascript:x", "javascript", "javascripts:x", "https://x.y/javascript:z", "java\u0000script:", "j\ra\tvascript\n:x", "java\u017fcript:x"];
+pairs("urls.json", urls.map(s => [s, renderToString(createElement("a", { href: s })).slice(9, -6)]));

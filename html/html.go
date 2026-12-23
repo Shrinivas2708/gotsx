@@ -58,3 +58,87 @@ func AppendNumber(b []byte, f float64) []byte {
 	}
 	return b
 }
+
+// AppendInt appends i as JavaScript prints it. JavaScript numbers are float64,
+// so integers beyond 2^53 lose precision in the browser and must do so here.
+func AppendInt(b []byte, i int64) []byte {
+	if i > 1<<53 || i < -1<<53 {
+		return AppendNumber(b, float64(i))
+	}
+	return strconv.AppendInt(b, i, 10)
+}
+
+// Number returns f formatted like JavaScript's String(number).
+func Number(f float64) string { return string(AppendNumber(nil, f)) }
+
+// Fixed returns f formatted like JavaScript's f.toFixed(digits).
+func Fixed(f float64, digits int) string {
+	if math.IsNaN(f) || math.Abs(f) >= 1e21 {
+		return Number(f)
+	}
+	if f == 0 {
+		f = 0 // drop the sign of -0
+	}
+	// Go rounds exact ties to even and JavaScript rounds them away from zero.
+	// A tie has a finite expansion that ends in 5 one digit further on.
+	if scaled := math.Ldexp(f, digits+1); scaled == math.Trunc(scaled) {
+		long := strconv.FormatFloat(f, 'f', digits+1, 64)
+		if long[len(long)-1] == '5' {
+			return roundUp(long[:len(long)-1])
+		}
+	}
+	return strconv.FormatFloat(f, 'f', digits, 64)
+}
+
+// roundUp adds one to the last digit of a decimal number.
+func roundUp(s string) string {
+	b := []byte(s)
+	if b[len(b)-1] == '.' {
+		b = b[:len(b)-1]
+	}
+	for i := len(b) - 1; i >= 0; i-- {
+		switch {
+		case b[i] == '9':
+			b[i] = '0'
+		case b[i] >= '0' && b[i] < '9':
+			b[i]++
+			return string(b)
+		}
+	}
+	if b[0] == '-' {
+		return "-1" + string(b[1:])
+	}
+	return "1" + string(b)
+}
+
+// AppendURL appends an escaped URL attribute. Like React, it replaces
+// javascript: URLs, which would let a value from a user run as code.
+func AppendURL(b []byte, url string) []byte {
+	if isJavaScriptURL(url) {
+		url = "javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')"
+	}
+	return AppendText(b, url)
+}
+
+func isJavaScriptURL(url string) bool {
+	i := 0
+	for i < len(url) && url[i] <= ' ' {
+		i++
+	}
+	const scheme = "javascript:"
+	matched := 0
+	for ; i < len(url) && matched < len(scheme); i++ {
+		c := url[i]
+		if c >= 'A' && c <= 'Z' {
+			c += 'a' - 'A'
+		}
+		switch {
+		case c == scheme[matched]:
+			matched++
+		case matched > 0 && (c == '\r' || c == '\n' || c == '\t'):
+		default:
+			return false
+		}
+	}
+	return matched == len(scheme)
+}

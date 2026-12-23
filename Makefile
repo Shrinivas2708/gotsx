@@ -1,4 +1,4 @@
-.PHONY: check test fuzz lint golden release-build
+.PHONY: generate check test fuzz lint golden release-build
 
 FUZZTIME ?= 15s
 
@@ -19,6 +19,9 @@ lint: ## needs golangci-lint v2
 
 golden: ## rebuild the golden files from real React
 	cd oracle && npm ci --ignore-scripts --no-audit --no-fund && npm run golden
+
+generate: ## recompile the test pages after a compiler change
+	go test ./compiler -run TestMatchesReact -update
 
 release-build: ## build release archives locally without publishing
 	scripts/release.sh v0.0.0-local

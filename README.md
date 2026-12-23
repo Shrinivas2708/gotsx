@@ -6,7 +6,7 @@
 
 Write React pages and a Go backend. Ship one file, with no Node in production.
 
-> **Status: early.** The page compiler is being built. There is nothing to use yet.
+> **Status: early.** The compiler works for simple pages, but there is no `build` command yet, so you cannot use it for an app.
 
 ## The idea
 
